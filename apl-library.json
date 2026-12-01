@@ -1,0 +1,20 @@
+{
+  "name": "pymongo",
+  "package": "pymongo",
+  "version": "1.0.0",
+  "title": "مكتبة pymongo — قاعدة MongoDB للغة APL",
+  "description": "قاعدة MongoDB. كلمات عربية للغة APL تلف حزمة pymongo.",
+  "entry": "pymongo_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pymongo"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pymongo"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pymongo"
+}
