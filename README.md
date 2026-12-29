@@ -1,3 +1,5 @@
+Last updated: 2026-12-01
+
 # مكتبة pymongo للغة APL
 
 قاعدة MongoDB. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pymongo`.
